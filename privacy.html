@@ -18,11 +18,11 @@
 <p class="muted">Last updated: 20 December 2026</p>
 
 <p>This policy covers the Loom Studio app: a private tool that publishes Loom Studio's own videos to Loom
-Studio's own YouTube channels and reads those channels' analytics. It also covers this website.</p>
+Studio's own YouTube channels and Instagram accounts and reads their analytics. It also covers this website.</p>
 
 <h2>Who uses the app</h2>
 <p>Only the owner of the Loom Studio channels. The app is not offered to the public. It never signs in to, reads
-or changes anyone else's Google or YouTube account.</p>
+or changes anyone else's Google, YouTube or Instagram account.</p>
 
 <h2>What it accesses, and why</h2>
 <p>When the owner signs in with Google and grants access, the app uses the YouTube API Services to:</p>
@@ -36,10 +36,21 @@ or changes anyone else's Google or YouTube account.</p>
 </ul>
 <p>It does not access Gmail, contacts, files or any other Google data, and it does not read comments or
 messages from viewers.</p>
+<p>When the owner signs in with Instagram (Instagram API with Instagram Login) and grants access, the app uses
+it to:</p>
+<ul>
+  <li><b>Publish Reels</b> to the owner's Instagram professional accounts: upload a finished video with its caption
+    and cover, and check that it was published.</li>
+  <li><b>Read basic account information</b>: the account's ID, username, and the list of its own posts.</li>
+  <li><b>Read Instagram insights</b> for the owner's own posts and accounts: plays and views, reach, likes,
+    comment, save and share counts, watch time, and follower counts.</li>
+</ul>
+<p>It does not read or send direct messages, does not read the text of comments, and does not access any other
+Instagram or Facebook account.</p>
 
 <h2>Where the data is kept</h2>
 <p>Everything stays on the owner's own computer. Sign-in tokens are stored encrypted on that computer and never
-leave it except to talk to Google. Analytics numbers are kept in a local database there. Nothing is sent to any
+leave it except to talk to Google or Meta. Analytics numbers are kept in a local database there. Nothing is sent to any
 other server, sold, shared with third parties, or used for advertising.</p>
 <p>Loom Studio's use of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
@@ -50,11 +61,20 @@ including the Limited Use requirements.</p>
 <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of your data is covered by the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>Revoking access and deleting data</h2>
-<p>Access can be revoked at any time on the Google security settings page:
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Once revoked, the app can no
-longer reach the channel. The owner can delete the locally stored tokens and analytics at any time; on request
-they are deleted within 7 days.</p>
+<h2>Instagram and Meta</h2>
+<p>The app uses the Instagram Platform from Meta and follows the
+<a href="https://developers.facebook.com/terms/">Meta Platform Terms</a>. Meta's handling of your data is covered by the
+<a href="https://privacycenter.instagram.com/policy">Instagram Privacy Policy</a>.</p>
+
+<h2 id="deletion">Revoking access and deleting data</h2>
+<p><b>Google / YouTube:</b> revoke access at any time on the Google security settings page:
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p><b>Instagram:</b> in the Instagram app go to Settings, then <i>Website permissions</i>, then <i>Apps and
+websites</i>, and remove Loom Studio.</p>
+<p>Once access is revoked, the app can no longer reach the account. To have the locally stored tokens, account
+information and analytics deleted, revoke access as above and
+<a href="https://github.com/LoomStudiosAnimation/LoomStudiosAnimation.github.io/issues">open an issue on GitHub</a>
+asking for deletion: it is completed within 7 days. The owner can also delete it at any time.</p>
 
 <h2>This website</h2>
 <p>This site has no cookies, no analytics and no ads. Its host (GitHub Pages) may keep standard server logs
